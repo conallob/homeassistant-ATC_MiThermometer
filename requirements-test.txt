@@ -8,6 +8,6 @@ aiohttp>=3.14.5
 bleak>=0.21.0
 bleak-retry-connector>=4.7.1
 pyserial>=3.5
-packaging>=23.0
+packaging>=26.3
 # Time zone database for the HA test fixtures (US/Pacific); not present on all runners
 tzdata
